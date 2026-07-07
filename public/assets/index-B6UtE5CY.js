@@ -1,0 +1,1 @@
+import{u as n,j as e}from"./index-B0lAKp3E.js";const a=({error:r,reset:s})=>{const t=n();return e.jsxs("div",{className:"p-4 text-sm",children:[e.jsxs("p",{className:"text-red-700",children:["Erro: ",r.message]}),e.jsx("button",{className:"mt-2 underline",onClick:()=>{t.invalidate(),s()},children:"Tentar novamente"})]})};export{a as errorComponent};
